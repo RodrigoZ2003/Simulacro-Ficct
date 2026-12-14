@@ -136,3 +136,18 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Configuracion final de entrega
+!/Builds/
+/Builds/*
+!/Builds/Windows/
+
+# Configuraciones locales
+/.claude/
+/.vscode/
+/~/
+
+# Archivos innecesarios del ejecutable
+/Builds/**/*_BackUpThisFolder_ButDontShipItWithYourGame/
+/Builds/**/*_BurstDebugInformation_DoNotShip/
+.DS_Store
